@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ultah Aditya ke-16 🎉</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+      flex-direction: column;
+      color: #721817;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.4em;
+    }
+
+    p {
+      font-size: 1.2em;
+      margin-bottom: 1.5em;
+      max-width: 500px;
+    }
+
+    #loveButton {
+      background-color: #e91e63;
+      border: none;
+      padding: 12px 30px;
+      font-size: 1.2em;
+      color: white;
+      border-radius: 40px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(233, 30, 99, 0.5);
+    }
+
+    #loveButton:hover {
+      background-color: #ad1457;
+    }
+
+    .heart {
+      position: fixed;
+      font-size: 24px;
+      color: #e91e63;
+      animation: floatUp 2s forwards ease-out;
+      user-select: none;
+      pointer-events: none;
+      opacity: 0.9;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.9;
+      }
+      100% {
+        transform: translateY(-150px) scale(1.5);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Selamat Ulang Tahun ke-16, Aditya Wardana! 🥳</h1>
+
+  <p>HAIII PACARR AKUUUUU💖,ciee km buka web yg aku buka yaa, ini aku bikin untuk pacar aku yg paling aku sayang. Anjayyyy </p>
+<p>aku mau ngucapin buat kamu. Selamat Ulang Tahun buat pacar akuu, semoga di tahun ini banyak hal baik yg dateng ke kamu, lebih nurut sm mamah, lebih penyabar lagi ngadepin aku, rezekinya makin banyak, di beri kesehatan yg baik, jangan ngerokok!, dan JANGAN SALAH PERGAULANN, aku gamau km ikut" yg gajelas yaaa, lingkungan pertemananya harus yg bener, km udh gede pasti tau mana yg baik mana yg engga.</p>
+<p>OHH IYAAA, jadi adit yg aku kenal teruss ya? jangan pernah berubah yaa heuumm, aku minta maaf ya kalo aku suka marah-marah ke kamu hehehe, suka ninggalin km bobo, ngambekan ke kamu, apalagi yak, kayanya banyak deh sifat aku yg bikin km cape, intinya aku bener-bener minta maaf yaa gantenggg. </p>
+<p> Aku juga mau bilang makasi banyak ke kmu udh bener bener ngertiin aku, makasi udh effort banget ke aku, walaupun kita sekarang beda sekolah akau harap cinta km masi sama ya ke aku, kita di sini sama sama jaga perasaan, gaboleh pindah ke lain hati, okeeey? apalagi ya, sebernya banyak tapi aku mau nya di langsung ajaa yaaaa. udah deh segitu aja hihihi</p>
+<p> Sekali lagi aku mau ngucapin Selamat Ulang Tahun Aditya Wardana Ke-16 Tahun YEAAAYYYY</p>
+  <button id="loveButton">Kirim Cinta ❤</button>
+  <script>
+    const loveButton = document.getElementById('loveButton');
+
+    loveButton.addEventListener('click', () => {
+      for (let i = 0; i < 16; i++) {
+        setTimeout(createHeart, i * 100);
+      }
+    });
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '❤';
+
+      heart.style.left = Math.random() * window.innerWidth + 'px';
+      heart.style.bottom = '20px';
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
